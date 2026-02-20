@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+    <header class="w-[80%] mx-auto">
+        <h1 class="text-green-500 font-bold text-4xl mb-5">Plant Trucker</h1>
+        <div class="grid grid-cols-3 gap-3 mt-1">
+            <div class="p-4 bg-amber-300 rounded-2xl">
+                <p>Total</p>
+                <p id="taotal">0</p>
+            </div>
+            <div class="p-4 bg-green-400 rounded-2xl">
+                 <p>Thrive</p>
+                <p id="theriviling-cou">0</p>
+            </div>
+
+            <div class="p-4 bg-pink-200 rounded-2xl">
+                 <p>Strugling</p>
+                <p id="strugaling-counter">0</p>
+            </div>
+        </div>
+    </header>
+
+    <hr class="my-5">
+    <main class="w-[80%] mx-auto">
+        <div>
+            <button class="bg-black text-white px-3 py-2 rounded-md mr-1" id="all-filter-btn">All</button>
+            <button class="bg-gray-300 px-3 py-2 rounded-md mr-1" id="thriving-btn">Thriving</button>
+            <button class="bg-gray-300 px-3 py-2 rounded-md mr-1" id="struggling-btn">Struggling</button>
+        </div>
+    </main>
+</body>
+</html>
